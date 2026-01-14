@@ -1,0 +1,18 @@
+#ex4 .p1[data-count]:after{
+    position: absolute;
+    left: 98%;
+    bottom:58%;
+    content: attr(data-count);
+    color: #fff;
+    font-size: 32%;
+    font-weight: 700;
+    padding: 0.8em;
+    border-radius: 50%;
+    min-width: 18px;
+    line-height: 0.5em;
+    text-align: center;
+    background: rgba(255,0,0,0.85);
+}
+#ex4 .fa-stack{
+    width:1.5rem;
+}
